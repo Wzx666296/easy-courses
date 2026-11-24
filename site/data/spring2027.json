@@ -1,6 +1,6 @@
 {
  "term": "Spring 2027",
- "builtAt": "2026-11-16",
+ "builtAt": "2026-11-24",
  "sources": {
   "grades": "https://waf.cs.illinois.edu/visualizations/Grade-Disparities-and-Accolades-by-Instructor/",
   "schedule": "https://courses.illinois.edu/schedule/2027/spring"
@@ -3812,8 +3812,8 @@
    "gradesFrom": null,
    "title": "Popular Cultures of Contemporary East Asia",
    "geneds": [
-    "Humanities - Lit & Arts",
-    "Cultural Studies - Non-West"
+    "Cultural Studies - Non-West",
+    "Humanities - Lit & Arts"
    ],
    "offered": true,
    "overall": {
@@ -3830,7 +3830,7 @@
      "modes": [
       "inperson"
      ],
-     "sections": 1,
+     "sections": 10,
      "schedule": [
       {
        "type": "Lecture",
@@ -3843,134 +3843,7 @@
        "sections": [
         "GP"
        ]
-      }
-     ],
-     "homepage": null,
-     "stats": null,
-     "notes": [
-      {
-       "type": "noData"
-      }
-     ]
-    },
-    {
-     "name": "Yating Li",
-     "role": "discussion",
-     "modes": [
-      "inperson"
-     ],
-     "sections": 3,
-     "schedule": [
-      {
-       "type": "Discussion/Recitation",
-       "mode": "inperson",
-       "part": "full",
-       "days": "F",
-       "start": 600,
-       "end": 650,
-       "dates": "1/19–5/5",
-       "sections": [
-        "ADE"
-       ]
       },
-      {
-       "type": "Discussion/Recitation",
-       "mode": "inperson",
-       "part": "full",
-       "days": "F",
-       "start": 660,
-       "end": 710,
-       "dates": "1/19–5/5",
-       "sections": [
-        "ADG"
-       ]
-      },
-      {
-       "type": "Discussion/Recitation",
-       "mode": "inperson",
-       "part": "full",
-       "days": "F",
-       "start": 780,
-       "end": 830,
-       "dates": "1/19–5/5",
-       "sections": [
-        "ADH"
-       ]
-      }
-     ],
-     "homepage": null,
-     "stats": {
-      "aRate": 0.8376,
-      "aRateInclMinus": 0.8803,
-      "gpa": 3.85,
-      "students": 117,
-      "semesters": 2
-     },
-     "notes": []
-    },
-    {
-     "name": "Yuwei Jiang",
-     "role": "discussion",
-     "modes": [
-      "inperson"
-     ],
-     "sections": 3,
-     "schedule": [
-      {
-       "type": "Discussion/Recitation",
-       "mode": "inperson",
-       "part": "full",
-       "days": "R",
-       "start": 600,
-       "end": 650,
-       "dates": "1/19–5/5",
-       "sections": [
-        "ADF"
-       ]
-      },
-      {
-       "type": "Discussion/Recitation",
-       "mode": "inperson",
-       "part": "full",
-       "days": "R",
-       "start": 660,
-       "end": 710,
-       "dates": "1/19–5/5",
-       "sections": [
-        "AD7"
-       ]
-      },
-      {
-       "type": "Discussion/Recitation",
-       "mode": "inperson",
-       "part": "full",
-       "days": "R",
-       "start": 780,
-       "end": 830,
-       "dates": "1/19–5/5",
-       "sections": [
-        "ADB"
-       ]
-      }
-     ],
-     "homepage": null,
-     "stats": {
-      "aRate": 0.8214,
-      "aRateInclMinus": 0.8714,
-      "gpa": 3.8,
-      "students": 140,
-      "semesters": 3
-     },
-     "notes": []
-    },
-    {
-     "name": "Jingling Chen",
-     "role": "discussion",
-     "modes": [
-      "inperson"
-     ],
-     "sections": 9,
-     "schedule": [
       {
        "type": "Discussion/Recitation",
        "mode": "inperson",
@@ -4070,17 +3943,134 @@
       }
      ],
      "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
+    },
+    {
+     "name": "Ziemowit Jagiello",
+     "role": "discussion",
+     "modes": [
+      "inperson"
+     ],
+     "sections": 3,
+     "schedule": [
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "full",
+       "days": "F",
+       "start": 600,
+       "end": 650,
+       "dates": "1/19–5/5",
+       "sections": [
+        "ADE"
+       ]
+      },
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "full",
+       "days": "F",
+       "start": 660,
+       "end": 710,
+       "dates": "1/19–5/5",
+       "sections": [
+        "ADG"
+       ]
+      },
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "full",
+       "days": "F",
+       "start": 960,
+       "end": 1010,
+       "dates": "1/19–5/5",
+       "sections": [
+        "ADC"
+       ]
+      }
+     ],
+     "homepage": null,
      "stats": {
-      "aRate": 0.6684,
-      "aRateInclMinus": 0.7824,
-      "gpa": 3.66,
-      "students": 193,
+      "aRate": 0.8478,
+      "aRateInclMinus": 0.913,
+      "gpa": 3.89,
+      "students": 46,
       "semesters": 1
+     },
+     "notes": [
+      {
+       "type": "nameMatch",
+       "wafName": "Ziemowit"
+      },
+      {
+       "type": "smallSample",
+       "students": 46
+      }
+     ]
+    },
+    {
+     "name": "Yuwei Jiang",
+     "role": "discussion",
+     "modes": [
+      "inperson"
+     ],
+     "sections": 3,
+     "schedule": [
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "full",
+       "days": "F",
+       "start": 780,
+       "end": 830,
+       "dates": "1/19–5/5",
+       "sections": [
+        "ADH"
+       ]
+      },
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "full",
+       "days": "R",
+       "start": 600,
+       "end": 650,
+       "dates": "1/19–5/5",
+       "sections": [
+        "ADF"
+       ]
+      },
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "full",
+       "days": "R",
+       "start": 660,
+       "end": 710,
+       "dates": "1/19–5/5",
+       "sections": [
+        "AD7"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": {
+      "aRate": 0.8214,
+      "aRateInclMinus": 0.8714,
+      "gpa": 3.8,
+      "students": 140,
+      "semesters": 3
      },
      "notes": []
     },
     {
-     "name": "Ruoyi Bian",
+     "name": "R Wang",
      "role": "discussion",
      "modes": [
       "inperson"
@@ -4115,27 +4105,20 @@
        "type": "Discussion/Recitation",
        "mode": "inperson",
        "part": "full",
-       "days": "F",
-       "start": 960,
-       "end": 1010,
+       "days": "R",
+       "start": 780,
+       "end": 830,
        "dates": "1/19–5/5",
        "sections": [
-        "ADC"
+        "ADB"
        ]
       }
      ],
      "homepage": null,
-     "stats": {
-      "aRate": 0.6522,
-      "aRateInclMinus": 0.8261,
-      "gpa": 3.75,
-      "students": 69,
-      "semesters": 1
-     },
+     "stats": null,
      "notes": [
       {
-       "type": "smallSample",
-       "students": 69
+       "type": "noData"
       }
      ]
     }
@@ -4148,8 +4131,8 @@
    "description": "An introduction to the popular cultures and subcultures of China, Korea, and Japan through exposure to popular films, music, anime, games, and everyday practices. Already hugely popular in its home countries, East Asian popular culture has become familiar to American audiences through films, video games, food, toys, and comic books. The course explores the historical, social, cultural, and economic roots of this global appeal, while gauging popular culture's impact on national identity, gender, and lifestyle. No knowledge of East Asian languages is required. Same as CWL 230.",
    "credits": "3",
    "genedCodes": [
-    "LA",
-    "NW"
+    "NW",
+    "LA"
    ],
    "status": "offered"
   },
@@ -5936,8 +5919,8 @@
    "gradesFrom": null,
    "title": "Hip Hop Music: History and Culture",
    "geneds": [
-    "Humanities - Lit & Arts",
-    "Cultural Studies - US Minority"
+    "Cultural Studies - US Minority",
+    "Humanities - Lit & Arts"
    ],
    "offered": true,
    "overall": {
@@ -5986,8 +5969,8 @@
    "description": "A study of hip-hop from its beginnings in the post-industrial South Bronx of the 1970s to the global present. By focusing on the work of specific artists and movements, we will compare and contrast the production and consumption of hip-hop with other forms of popular music (including jazz, rock, disco, and pop). This course shows how musicians and listeners use hip-hop to express ideas about topics such as economics, nationalism, black power, feminism, and violence.",
    "credits": "3",
    "genedCodes": [
-    "LA",
-    "US"
+    "US",
+    "LA"
    ],
    "status": "offered"
   },
@@ -7844,11 +7827,11 @@
        "mode": "inperson",
        "part": "full",
        "days": "W",
-       "start": 840,
-       "end": 890,
+       "start": 660,
+       "end": 710,
        "dates": "1/19–5/5",
        "sections": [
-        "AD4"
+        "ADC"
        ]
       },
       {
@@ -7856,11 +7839,11 @@
        "mode": "inperson",
        "part": "full",
        "days": "W",
-       "start": 960,
-       "end": 1010,
+       "start": 840,
+       "end": 890,
        "dates": "1/19–5/5",
        "sections": [
-        "AD1"
+        "AD4"
        ]
       }
      ],
@@ -7959,11 +7942,11 @@
        "mode": "inperson",
        "part": "full",
        "days": "W",
-       "start": 660,
-       "end": 710,
+       "start": 840,
+       "end": 890,
        "dates": "1/19–5/5",
        "sections": [
-        "ADC"
+        "AD7"
        ]
       },
       {
@@ -7971,11 +7954,11 @@
        "mode": "inperson",
        "part": "full",
        "days": "W",
-       "start": 840,
-       "end": 890,
+       "start": 960,
+       "end": 1010,
        "dates": "1/19–5/5",
        "sections": [
-        "AD7"
+        "AD1"
        ]
       }
      ],
@@ -9604,8 +9587,8 @@
    "gradesFrom": null,
    "title": "Humanist Persp of Afro-Am Exp",
    "geneds": [
-    "Humanities - Lit & Arts",
-    "Cultural Studies - US Minority"
+    "Cultural Studies - US Minority",
+    "Humanities - Lit & Arts"
    ],
    "offered": true,
    "overall": {
@@ -9663,8 +9646,8 @@
    "description": "Presents the Afro-centric world view as it was manifested in traditional African society and in the Afro-American slave community. Shows that this world view merged with European notions of art and humanity, as revealed in modern Afro-American literature, art, and music. Same as CWL 226. Approved for both letter and S/U grading. Prerequisite: AFRO 100 or consent of instructor.",
    "credits": "3",
    "genedCodes": [
-    "LA",
-    "US"
+    "US",
+    "LA"
    ],
    "status": "offered"
   },
