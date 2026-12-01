@@ -1,6 +1,6 @@
 {
  "term": "Spring 2027",
- "builtAt": "2026-11-24",
+ "builtAt": "2026-12-01",
  "sources": {
   "grades": "https://waf.cs.illinois.edu/visualizations/Grade-Disparities-and-Accolades-by-Instructor/",
   "schedule": "https://courses.illinois.edu/schedule/2027/spring"
@@ -161,8 +161,8 @@
    "gradesFrom": null,
    "title": "The World Through Museums",
    "geneds": [
-    "Cultural Studies - Western",
-    "Social & Beh Sci - Soc Sci"
+    "Social & Beh Sci - Soc Sci",
+    "Cultural Studies - Western"
    ],
    "offered": true,
    "overall": {
@@ -213,8 +213,8 @@
    "description": "Examination of contemporary museums around the world, evaluating their roles as social institutions and communicators of heritage in increasingly global contexts. The first half of the course develops a framework for museum literacy (how to read museums) that incorporates anthropological, globalization, media and critical theories. The second half of the course is a virtual tour and evaluates museums using this analytical skill set. Same as ANTH 250.",
    "credits": "3",
    "genedCodes": [
-    "WCC",
-    "SS"
+    "SS",
+    "WCC"
    ],
    "status": "offered"
   },
@@ -224,8 +224,8 @@
    "gradesFrom": null,
    "title": "Gender & Sexuality in Latina/o Literature",
    "geneds": [
-    "Cultural Studies - US Minority",
-    "Humanities - Lit & Arts"
+    "Humanities - Lit & Arts",
+    "Cultural Studies - US Minority"
    ],
    "offered": true,
    "overall": {
@@ -274,8 +274,8 @@
    "description": "Examination of questions of gender, sexuality, and identity in contemporary Latina/Latino culture through a discussion of novels, performance pieces, essays and films. Spanish majors must complete writing assignments in Spanish. Instruction in English. Same as LLS 246.",
    "credits": "3",
    "genedCodes": [
-    "US",
-    "LA"
+    "LA",
+    "US"
    ],
    "status": "offered"
   },
@@ -746,8 +746,8 @@
    "gradesFrom": null,
    "title": "Indian Cinema in Context",
    "geneds": [
-    "Humanities - Lit & Arts",
-    "Cultural Studies - Non-West"
+    "Cultural Studies - Non-West",
+    "Humanities - Lit & Arts"
    ],
    "offered": true,
    "overall": {
@@ -798,8 +798,8 @@
    "description": "Introduction to Indian mainstream (mainly Bollywood) cinema and its evolution through the last seven decades. Topics to be explored include, but not limited to, the relation between Indian society/culture and its cinematic representations, cinema's resistance to dominant nationalist and patriarchal ideologies, its interactions with the postcolonial nation-state of India, how globalization has changed the industry. All films will be screened with subtitles. No knowledge of Hindi or any other Indian language is required. Same as MACS 207.",
    "credits": "3",
    "genedCodes": [
-    "LA",
-    "NW"
+    "NW",
+    "LA"
    ],
    "status": "offered"
   },
@@ -3812,8 +3812,8 @@
    "gradesFrom": null,
    "title": "Popular Cultures of Contemporary East Asia",
    "geneds": [
-    "Cultural Studies - Non-West",
-    "Humanities - Lit & Arts"
+    "Humanities - Lit & Arts",
+    "Cultural Studies - Non-West"
    ],
    "offered": true,
    "overall": {
@@ -4131,8 +4131,8 @@
    "description": "An introduction to the popular cultures and subcultures of China, Korea, and Japan through exposure to popular films, music, anime, games, and everyday practices. Already hugely popular in its home countries, East Asian popular culture has become familiar to American audiences through films, video games, food, toys, and comic books. The course explores the historical, social, cultural, and economic roots of this global appeal, while gauging popular culture's impact on national identity, gender, and lifestyle. No knowledge of East Asian languages is required. Same as CWL 230.",
    "credits": "3",
    "genedCodes": [
-    "NW",
-    "LA"
+    "LA",
+    "NW"
    ],
    "status": "offered"
   },
@@ -5919,8 +5919,8 @@
    "gradesFrom": null,
    "title": "Hip Hop Music: History and Culture",
    "geneds": [
-    "Cultural Studies - US Minority",
-    "Humanities - Lit & Arts"
+    "Humanities - Lit & Arts",
+    "Cultural Studies - US Minority"
    ],
    "offered": true,
    "overall": {
@@ -5969,8 +5969,8 @@
    "description": "A study of hip-hop from its beginnings in the post-industrial South Bronx of the 1970s to the global present. By focusing on the work of specific artists and movements, we will compare and contrast the production and consumption of hip-hop with other forms of popular music (including jazz, rock, disco, and pop). This course shows how musicians and listeners use hip-hop to express ideas about topics such as economics, nationalism, black power, feminism, and violence.",
    "credits": "3",
    "genedCodes": [
-    "US",
-    "LA"
+    "LA",
+    "US"
    ],
    "status": "offered"
   },
@@ -6198,8 +6198,8 @@
    "gradesFrom": null,
    "title": "Latin American Cultures",
    "geneds": [
-    "Cultural Studies - Non-West",
-    "Social & Beh Sci - Soc Sci"
+    "Social & Beh Sci - Soc Sci",
+    "Cultural Studies - Non-West"
    ],
    "offered": true,
    "overall": {
@@ -6253,8 +6253,8 @@
    "description": "Latin America considered as a theater of conflict and cultural experimentation among Native American, African, and Iberian peoples; their survival and transformation as reported in selected ethnographies and eyewitness sources; and some modern theories and controversies about their experience.",
    "credits": "4",
    "genedCodes": [
-    "NW",
-    "SS"
+    "SS",
+    "NW"
    ],
    "status": "offered"
   },
@@ -9219,8 +9219,8 @@
    "gradesFrom": null,
    "title": "Intro to Global Studies",
    "geneds": [
-    "Social & Beh Sci - Soc Sci",
-    "Cultural Studies - Western"
+    "Cultural Studies - Western",
+    "Social & Beh Sci - Soc Sci"
    ],
    "offered": true,
    "overall": {
@@ -9329,8 +9329,8 @@
    "description": "Foundation course for understanding a range of contemporary issues and learning to analyze them from multiple disciplinary perspectives. Students consider globalizing trends within themes of wealth and poverty; population, cultures, and human rights; environment and sustainability; and governance, conflict, and cooperation. Course objectives are to enhance knowledge of human cultures, their interactions and impacts on the world; develop skills for successfully negotiating realities of contemporary societies; and promote values for global learning, diversity, and sustainable futures.",
    "credits": "3",
    "genedCodes": [
-    "SS",
-    "WCC"
+    "WCC",
+    "SS"
    ],
    "status": "offered"
   },
@@ -10134,8 +10134,8 @@
    "gradesFrom": null,
    "title": "Exploring the Greek and Roman World",
    "geneds": [
-    "Humanities - Lit & Arts",
-    "Cultural Studies - Western"
+    "Cultural Studies - Western",
+    "Humanities - Lit & Arts"
    ],
    "offered": true,
    "overall": {
@@ -10357,8 +10357,8 @@
    "description": "Focused study of topics in ancient Greek and Roman literature, art, archaeology, and culture in their Mediterranean context. May also explore reflections in later literature and art. Same as CWL 220. May be repeated in separate terms, if topics vary.",
    "credits": "3",
    "genedCodes": [
-    "LA",
-    "WCC"
+    "WCC",
+    "LA"
    ],
    "status": "offered"
   },
