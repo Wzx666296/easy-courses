@@ -1,6 +1,6 @@
 {
  "term": "Spring 2027",
- "builtAt": "2026-12-01",
+ "builtAt": "2026-12-08",
  "sources": {
   "grades": "https://waf.cs.illinois.edu/visualizations/Grade-Disparities-and-Accolades-by-Instructor/",
   "schedule": "https://courses.illinois.edu/schedule/2027/spring"
@@ -161,8 +161,8 @@
    "gradesFrom": null,
    "title": "The World Through Museums",
    "geneds": [
-    "Social & Beh Sci - Soc Sci",
-    "Cultural Studies - Western"
+    "Cultural Studies - Western",
+    "Social & Beh Sci - Soc Sci"
    ],
    "offered": true,
    "overall": {
@@ -213,8 +213,8 @@
    "description": "Examination of contemporary museums around the world, evaluating their roles as social institutions and communicators of heritage in increasingly global contexts. The first half of the course develops a framework for museum literacy (how to read museums) that incorporates anthropological, globalization, media and critical theories. The second half of the course is a virtual tour and evaluates museums using this analytical skill set. Same as ANTH 250.",
    "credits": "3",
    "genedCodes": [
-    "SS",
-    "WCC"
+    "WCC",
+    "SS"
    ],
    "status": "offered"
   },
@@ -1778,8 +1778,8 @@
    "gradesFrom": null,
    "title": "Leisure and Consumer Culture",
    "geneds": [
-    "Social & Beh Sci - Soc Sci",
-    "Cultural Studies - Western"
+    "Cultural Studies - Western",
+    "Social & Beh Sci - Soc Sci"
    ],
    "offered": true,
    "overall": {
@@ -1841,8 +1841,8 @@
    "description": "Examination of contemporary patterns and meanings of leisure in a consumer society. Understanding of the impact of consumption on expressions of identity, gender, social class, race and ethnicity.",
    "credits": "3",
    "genedCodes": [
-    "SS",
-    "WCC"
+    "WCC",
+    "SS"
    ],
    "status": "offered"
   },
@@ -3331,10 +3331,9 @@
      "name": "Cezar Mamaril",
      "role": "lead",
      "modes": [
-      "inperson",
-      "online-A"
+      "inperson"
      ],
-     "sections": 2,
+     "sections": 1,
      "schedule": [
       {
        "type": "Lecture",
@@ -3346,18 +3345,6 @@
        "dates": "1/19–5/5",
        "sections": [
         "AL1"
-       ]
-      },
-      {
-       "type": "Online",
-       "mode": "online",
-       "part": "A",
-       "days": "",
-       "start": null,
-       "end": null,
-       "dates": "1/19–3/12",
-       "sections": [
-        "ON1"
        ]
       }
      ],
@@ -3373,6 +3360,35 @@
       {
        "type": "smallSample",
        "students": 91
+      }
+     ]
+    },
+    {
+     "name": "G Kpene",
+     "role": "lead",
+     "modes": [
+      "online-A"
+     ],
+     "sections": 1,
+     "schedule": [
+      {
+       "type": "Online",
+       "mode": "online",
+       "part": "A",
+       "days": "",
+       "start": null,
+       "end": null,
+       "dates": "1/19–3/12",
+       "sections": [
+        "ON1"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
       }
      ]
     },
@@ -3394,35 +3410,6 @@
        "dates": "3/15–5/5",
        "sections": [
         "ON2"
-       ]
-      }
-     ],
-     "homepage": null,
-     "stats": null,
-     "notes": [
-      {
-       "type": "noData"
-      }
-     ]
-    },
-    {
-     "name": "Y Hwang",
-     "role": "discussion",
-     "modes": [
-      "inperson"
-     ],
-     "sections": 1,
-     "schedule": [
-      {
-       "type": "Laboratory",
-       "mode": "inperson",
-       "part": "full",
-       "days": "F",
-       "start": 600,
-       "end": 650,
-       "dates": "1/19–5/5",
-       "sections": [
-        "AD1"
        ]
       }
      ],
@@ -3481,76 +3468,6 @@
        "dates": "1/19–5/5",
        "sections": [
         "AD3"
-       ]
-      }
-     ],
-     "homepage": null,
-     "stats": null,
-     "notes": [
-      {
-       "type": "noData"
-      }
-     ]
-    },
-    {
-     "name": "M Matarneh",
-     "role": "discussion",
-     "modes": [
-      "inperson"
-     ],
-     "sections": 1,
-     "schedule": [
-      {
-       "type": "Laboratory",
-       "mode": "inperson",
-       "part": "full",
-       "days": "W",
-       "start": 840,
-       "end": 890,
-       "dates": "1/19–5/5",
-       "sections": [
-        "AD4"
-       ]
-      }
-     ],
-     "homepage": null,
-     "stats": null,
-     "notes": [
-      {
-       "type": "noData"
-      }
-     ]
-    },
-    {
-     "name": "J Baah",
-     "role": "discussion",
-     "modes": [
-      "inperson"
-     ],
-     "sections": 2,
-     "schedule": [
-      {
-       "type": "Laboratory",
-       "mode": "inperson",
-       "part": "full",
-       "days": "W",
-       "start": 900,
-       "end": 950,
-       "dates": "1/19–5/5",
-       "sections": [
-        "AD5"
-       ]
-      },
-      {
-       "type": "Laboratory",
-       "mode": "inperson",
-       "part": "full",
-       "days": "W",
-       "start": 960,
-       "end": 1010,
-       "dates": "1/19–5/5",
-       "sections": [
-        "AD6"
        ]
       }
      ],
@@ -6198,8 +6115,8 @@
    "gradesFrom": null,
    "title": "Latin American Cultures",
    "geneds": [
-    "Social & Beh Sci - Soc Sci",
-    "Cultural Studies - Non-West"
+    "Cultural Studies - Non-West",
+    "Social & Beh Sci - Soc Sci"
    ],
    "offered": true,
    "overall": {
@@ -6253,8 +6170,8 @@
    "description": "Latin America considered as a theater of conflict and cultural experimentation among Native American, African, and Iberian peoples; their survival and transformation as reported in selected ethnographies and eyewitness sources; and some modern theories and controversies about their experience.",
    "credits": "4",
    "genedCodes": [
-    "SS",
-    "NW"
+    "NW",
+    "SS"
    ],
    "status": "offered"
   },
@@ -6624,6 +6541,35 @@
        "mode": "inperson",
        "part": "full",
        "days": "R",
+       "start": 930,
+       "end": 1010,
+       "dates": "1/19–5/5",
+       "sections": [
+        "AB5"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
+    },
+    {
+     "name": "J Oh",
+     "role": "lead",
+     "modes": [
+      "inperson"
+     ],
+     "sections": 1,
+     "schedule": [
+      {
+       "type": "Laboratory",
+       "mode": "inperson",
+       "part": "full",
+       "days": "R",
        "start": 750,
        "end": 830,
        "dates": "1/19–5/5",
@@ -6960,6 +6906,122 @@
       "semesters": 5
      },
      "notes": []
+    },
+    {
+     "name": "X Saldana",
+     "role": "lead",
+     "modes": [
+      "online-B"
+     ],
+     "sections": 1,
+     "schedule": [
+      {
+       "type": "Online",
+       "mode": "online",
+       "part": "B",
+       "days": "MW",
+       "start": 780,
+       "end": 890,
+       "dates": "3/15–5/5",
+       "sections": [
+        "WGE"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
+    },
+    {
+     "name": "R Schmidt",
+     "role": "lead",
+     "modes": [
+      "online-B"
+     ],
+     "sections": 1,
+     "schedule": [
+      {
+       "type": "Online",
+       "mode": "online",
+       "part": "B",
+       "days": "MW",
+       "start": 780,
+       "end": 890,
+       "dates": "3/15–5/5",
+       "sections": [
+        "WGE"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
+    },
+    {
+     "name": "A Steele",
+     "role": "lead",
+     "modes": [
+      "online-B"
+     ],
+     "sections": 1,
+     "schedule": [
+      {
+       "type": "Online",
+       "mode": "online",
+       "part": "B",
+       "days": "MW",
+       "start": 780,
+       "end": 890,
+       "dates": "3/15–5/5",
+       "sections": [
+        "WGE"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
+    },
+    {
+     "name": "H Timalsina",
+     "role": "lead",
+     "modes": [
+      "online-B"
+     ],
+     "sections": 1,
+     "schedule": [
+      {
+       "type": "Online",
+       "mode": "online",
+       "part": "B",
+       "days": "MW",
+       "start": 780,
+       "end": 890,
+       "dates": "3/15–5/5",
+       "sections": [
+        "WGE"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
     }
    ],
    "extras": {},
@@ -9219,8 +9281,8 @@
    "gradesFrom": null,
    "title": "Intro to Global Studies",
    "geneds": [
-    "Cultural Studies - Western",
-    "Social & Beh Sci - Soc Sci"
+    "Social & Beh Sci - Soc Sci",
+    "Cultural Studies - Western"
    ],
    "offered": true,
    "overall": {
@@ -9329,8 +9391,8 @@
    "description": "Foundation course for understanding a range of contemporary issues and learning to analyze them from multiple disciplinary perspectives. Students consider globalizing trends within themes of wealth and poverty; population, cultures, and human rights; environment and sustainability; and governance, conflict, and cooperation. Course objectives are to enhance knowledge of human cultures, their interactions and impacts on the world; develop skills for successfully negotiating realities of contemporary societies; and promote values for global learning, diversity, and sustainable futures.",
    "credits": "3",
    "genedCodes": [
-    "WCC",
-    "SS"
+    "SS",
+    "WCC"
    ],
    "status": "offered"
   },
@@ -10134,8 +10196,8 @@
    "gradesFrom": null,
    "title": "Exploring the Greek and Roman World",
    "geneds": [
-    "Cultural Studies - Western",
-    "Humanities - Lit & Arts"
+    "Humanities - Lit & Arts",
+    "Cultural Studies - Western"
    ],
    "offered": true,
    "overall": {
@@ -10347,6 +10409,35 @@
        "type": "noData"
       }
      ]
+    },
+    {
+     "name": "M Hadjipolycarpou",
+     "role": "lead",
+     "modes": [
+      "inperson-B"
+     ],
+     "sections": 1,
+     "schedule": [
+      {
+       "type": "Lecture-Discussion",
+       "mode": "inperson",
+       "part": "B",
+       "days": "MW",
+       "start": 900,
+       "end": 1010,
+       "dates": "3/15–5/5",
+       "sections": [
+        "H"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
     }
    ],
    "extras": {},
@@ -10357,8 +10448,8 @@
    "description": "Focused study of topics in ancient Greek and Roman literature, art, archaeology, and culture in their Mediterranean context. May also explore reflections in later literature and art. Same as CWL 220. May be repeated in separate terms, if topics vary.",
    "credits": "3",
    "genedCodes": [
-    "WCC",
-    "LA"
+    "LA",
+    "WCC"
    ],
    "status": "offered"
   },
