@@ -1,6 +1,6 @@
 {
  "term": "Spring 2027",
- "builtAt": "2026-12-08",
+ "builtAt": "2026-12-15",
  "sources": {
   "grades": "https://waf.cs.illinois.edu/visualizations/Grade-Disparities-and-Accolades-by-Instructor/",
   "schedule": "https://courses.illinois.edu/schedule/2027/spring"
@@ -304,7 +304,7 @@
       "inperson",
       "online"
      ],
-     "sections": 22,
+     "sections": 18,
      "schedule": [
       {
        "type": "Lecture",
@@ -339,10 +339,6 @@
        "end": null,
        "dates": "1/19–5/5",
        "sections": [
-        "ADA",
-        "ADB",
-        "ADC",
-        "ADD",
         "ADE",
         "ADF",
         "ADG",
@@ -371,38 +367,6 @@
       "semesters": 17
      },
      "notes": []
-    },
-    {
-     "name": "L Yaralian",
-     "role": "discussion",
-     "modes": [
-      "online"
-     ],
-     "sections": 4,
-     "schedule": [
-      {
-       "type": "Online",
-       "mode": "online",
-       "part": "full",
-       "days": "",
-       "start": null,
-       "end": null,
-       "dates": "1/19–5/5",
-       "sections": [
-        "ADA",
-        "ADB",
-        "ADC",
-        "ADD"
-       ]
-      }
-     ],
-     "homepage": null,
-     "stats": null,
-     "notes": [
-      {
-       "type": "noData"
-      }
-     ]
     },
     {
      "name": "S Ortiz Vazquez",
@@ -1107,7 +1071,77 @@
     "students": 6620,
     "semesters": 36
    },
-   "teachers": [],
+   "teachers": [
+    {
+     "name": "Catherine Doubles",
+     "role": "lead",
+     "modes": [
+      "inperson-B"
+     ],
+     "sections": 1,
+     "schedule": [
+      {
+       "type": "Packaged Section",
+       "mode": "inperson",
+       "part": "B",
+       "days": "MWF",
+       "start": 600,
+       "end": 710,
+       "dates": "3/15–5/5",
+       "sections": [
+        "1"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": {
+      "aRate": 0.6444,
+      "aRateInclMinus": 0.8,
+      "gpa": 3.64,
+      "students": 45,
+      "semesters": 1
+     },
+     "notes": [
+      {
+       "type": "nameMatch",
+       "wafName": "Catherine"
+      },
+      {
+       "type": "smallSample",
+       "students": 45
+      }
+     ]
+    },
+    {
+     "name": "R Rabanes",
+     "role": "lead",
+     "modes": [
+      "inperson-B"
+     ],
+     "sections": 1,
+     "schedule": [
+      {
+       "type": "Packaged Section",
+       "mode": "inperson",
+       "part": "B",
+       "days": "MWF",
+       "start": 600,
+       "end": 710,
+       "dates": "3/15–5/5",
+       "sections": [
+        "1"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
+    }
+   ],
    "extras": {},
    "prereq": "",
    "notes": [],
@@ -1117,7 +1151,7 @@
     "NW",
     "SS"
    ],
-   "status": "noTeacher"
+   "status": "offered"
   },
   {
    "code": "HDFS 105",
@@ -1778,8 +1812,8 @@
    "gradesFrom": null,
    "title": "Leisure and Consumer Culture",
    "geneds": [
-    "Cultural Studies - Western",
-    "Social & Beh Sci - Soc Sci"
+    "Social & Beh Sci - Soc Sci",
+    "Cultural Studies - Western"
    ],
    "offered": true,
    "overall": {
@@ -1841,8 +1875,8 @@
    "description": "Examination of contemporary patterns and meanings of leisure in a consumer society. Understanding of the impact of consumption on expressions of identity, gender, social class, race and ethnicity.",
    "credits": "3",
    "genedCodes": [
-    "WCC",
-    "SS"
+    "SS",
+    "WCC"
    ],
    "status": "offered"
   },
@@ -2294,8 +2328,8 @@
    "gradesFrom": null,
    "title": "Intro to Contemporary Dance",
    "geneds": [
-    "Cultural Studies - Western",
-    "Humanities - Lit & Arts"
+    "Humanities - Lit & Arts",
+    "Cultural Studies - Western"
    ],
    "offered": true,
    "overall": {
@@ -2627,8 +2661,8 @@
    "description": "[IAI Code: F1906] Overview of major works, figures, and trends responsible for shaping dance as an evolving contemporary art form. The course will have lecture, viewing, discussion and experiential (studio participation) components. For non-dance majors.",
    "credits": "3",
    "genedCodes": [
-    "WCC",
-    "LA"
+    "LA",
+    "WCC"
    ],
    "status": "offered"
   },
@@ -9230,6 +9264,54 @@
    "teachers": [
     {
      "name": "Faith Baker",
+     "role": "lead",
+     "modes": [
+      "inperson"
+     ],
+     "sections": 2,
+     "schedule": [
+      {
+       "type": "Lecture",
+       "mode": "inperson",
+       "part": "full",
+       "days": "M",
+       "start": 780,
+       "end": 830,
+       "dates": "1/19–5/5",
+       "sections": [
+        "AL"
+       ]
+      },
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "full",
+       "days": "W",
+       "start": 780,
+       "end": 890,
+       "dates": "1/19–5/5",
+       "sections": [
+        "AD2"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": {
+      "aRate": 0.9104,
+      "aRateInclMinus": 0.9552,
+      "gpa": 3.89,
+      "students": 67,
+      "semesters": 3
+     },
+     "notes": [
+      {
+       "type": "smallSample",
+       "students": 67
+      }
+     ]
+    },
+    {
+     "name": "S Hadinezhad",
      "role": "discussion",
      "modes": [
       "inperson"
@@ -9250,17 +9332,10 @@
       }
      ],
      "homepage": null,
-     "stats": {
-      "aRate": 0.9104,
-      "aRateInclMinus": 0.9552,
-      "gpa": 3.89,
-      "students": 67,
-      "semesters": 3
-     },
+     "stats": null,
      "notes": [
       {
-       "type": "smallSample",
-       "students": 67
+       "type": "noData"
       }
      ]
     }
@@ -10427,7 +10502,7 @@
        "end": 1010,
        "dates": "3/15–5/5",
        "sections": [
-        "H"
+        "F"
        ]
       }
      ],
@@ -10443,9 +10518,9 @@
    "extras": {},
    "prereq": "",
    "notes": [
-    "Same as CWL 220. May be repeated in separate terms, if topics vary."
+    "Additional fees may apply. See Class Schedule. May be repeated in separate terms if topics vary."
    ],
-   "description": "Focused study of topics in ancient Greek and Roman literature, art, archaeology, and culture in their Mediterranean context. May also explore reflections in later literature and art. Same as CWL 220. May be repeated in separate terms, if topics vary.",
+   "description": "Focused study of topics in ancient Greek and Roman literature, art, archaeology, and culture in their Mediterranean context. May also explore reflections in later literature and art. Additional fees may apply. See Class Schedule. May be repeated in separate terms if topics vary.",
    "credits": "3",
    "genedCodes": [
     "LA",
