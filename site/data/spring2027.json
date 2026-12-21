@@ -1,6 +1,6 @@
 {
  "term": "Spring 2027",
- "builtAt": "2026-12-15",
+ "builtAt": "2026-12-21",
  "sources": {
   "grades": "https://waf.cs.illinois.edu/visualizations/Grade-Disparities-and-Accolades-by-Instructor/",
   "schedule": "https://courses.illinois.edu/schedule/2027/spring"
@@ -224,8 +224,8 @@
    "gradesFrom": null,
    "title": "Gender & Sexuality in Latina/o Literature",
    "geneds": [
-    "Humanities - Lit & Arts",
-    "Cultural Studies - US Minority"
+    "Cultural Studies - US Minority",
+    "Humanities - Lit & Arts"
    ],
    "offered": true,
    "overall": {
@@ -274,8 +274,8 @@
    "description": "Examination of questions of gender, sexuality, and identity in contemporary Latina/Latino culture through a discussion of novels, performance pieces, essays and films. Spanish majors must complete writing assignments in Spanish. Instruction in English. Same as LLS 246.",
    "credits": "3",
    "genedCodes": [
-    "LA",
-    "US"
+    "US",
+    "LA"
    ],
    "status": "offered"
   },
@@ -710,8 +710,8 @@
    "gradesFrom": null,
    "title": "Indian Cinema in Context",
    "geneds": [
-    "Cultural Studies - Non-West",
-    "Humanities - Lit & Arts"
+    "Humanities - Lit & Arts",
+    "Cultural Studies - Non-West"
    ],
    "offered": true,
    "overall": {
@@ -762,8 +762,8 @@
    "description": "Introduction to Indian mainstream (mainly Bollywood) cinema and its evolution through the last seven decades. Topics to be explored include, but not limited to, the relation between Indian society/culture and its cinematic representations, cinema's resistance to dominant nationalist and patriarchal ideologies, its interactions with the postcolonial nation-state of India, how globalization has changed the industry. All films will be screened with subtitles. No knowledge of Hindi or any other Indian language is required. Same as MACS 207.",
    "credits": "3",
    "genedCodes": [
-    "NW",
-    "LA"
+    "LA",
+    "NW"
    ],
    "status": "offered"
   },
@@ -1081,10 +1081,22 @@
      "sections": 1,
      "schedule": [
       {
-       "type": "Packaged Section",
+       "type": "Lecture",
        "mode": "inperson",
        "part": "B",
-       "days": "MWF",
+       "days": "MW",
+       "start": 600,
+       "end": 710,
+       "dates": "3/15–5/5",
+       "sections": [
+        "1"
+       ]
+      },
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "B",
+       "days": "F",
        "start": 600,
        "end": 710,
        "dates": "3/15–5/5",
@@ -1121,10 +1133,22 @@
      "sections": 1,
      "schedule": [
       {
-       "type": "Packaged Section",
+       "type": "Lecture",
        "mode": "inperson",
        "part": "B",
-       "days": "MWF",
+       "days": "MW",
+       "start": 600,
+       "end": 710,
+       "dates": "3/15–5/5",
+       "sections": [
+        "1"
+       ]
+      },
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "B",
+       "days": "F",
        "start": 600,
        "end": 710,
        "dates": "3/15–5/5",
@@ -1314,6 +1338,187 @@
        "dates": "3/15–5/5",
        "sections": [
         "C2"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
+    },
+    {
+     "name": "S August-Henry",
+     "role": "discussion",
+     "modes": [
+      "inperson"
+     ],
+     "sections": 2,
+     "schedule": [
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "full",
+       "days": "T",
+       "start": 540,
+       "end": 590,
+       "dates": "1/19–5/5",
+       "sections": [
+        "ADA"
+       ]
+      },
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "full",
+       "days": "T",
+       "start": 600,
+       "end": 650,
+       "dates": "1/19–5/5",
+       "sections": [
+        "ADC"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
+    },
+    {
+     "name": "Y Xu",
+     "role": "discussion",
+     "modes": [
+      "inperson"
+     ],
+     "sections": 2,
+     "schedule": [
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "full",
+       "days": "T",
+       "start": 600,
+       "end": 650,
+       "dates": "1/19–5/5",
+       "sections": [
+        "ADD"
+       ]
+      },
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "full",
+       "days": "T",
+       "start": 660,
+       "end": 710,
+       "dates": "1/19–5/5",
+       "sections": [
+        "ADE"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
+    },
+    {
+     "name": "M Mello Lopes Dobke",
+     "role": "discussion",
+     "modes": [
+      "inperson"
+     ],
+     "sections": 1,
+     "schedule": [
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "full",
+       "days": "T",
+       "start": 660,
+       "end": 710,
+       "dates": "1/19–5/5",
+       "sections": [
+        "ADF"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
+    },
+    {
+     "name": "J Gasperecz",
+     "role": "discussion",
+     "modes": [
+      "inperson"
+     ],
+     "sections": 1,
+     "schedule": [
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "full",
+       "days": "T",
+       "start": 720,
+       "end": 770,
+       "dates": "1/19–5/5",
+       "sections": [
+        "ADG"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
+    },
+    {
+     "name": "K Wang",
+     "role": "discussion",
+     "modes": [
+      "inperson"
+     ],
+     "sections": 2,
+     "schedule": [
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "full",
+       "days": "T",
+       "start": 720,
+       "end": 770,
+       "dates": "1/19–5/5",
+       "sections": [
+        "ADH"
+       ]
+      },
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "full",
+       "days": "T",
+       "start": 780,
+       "end": 830,
+       "dates": "1/19–5/5",
+       "sections": [
+        "ADI"
        ]
       }
      ],
@@ -2328,8 +2533,8 @@
    "gradesFrom": null,
    "title": "Intro to Contemporary Dance",
    "geneds": [
-    "Humanities - Lit & Arts",
-    "Cultural Studies - Western"
+    "Cultural Studies - Western",
+    "Humanities - Lit & Arts"
    ],
    "offered": true,
    "overall": {
@@ -2661,8 +2866,8 @@
    "description": "[IAI Code: F1906] Overview of major works, figures, and trends responsible for shaping dance as an evolving contemporary art form. The course will have lecture, viewing, discussion and experiential (studio participation) components. For non-dance majors.",
    "credits": "3",
    "genedCodes": [
-    "LA",
-    "WCC"
+    "WCC",
+    "LA"
    ],
    "status": "offered"
   },
@@ -3549,7 +3754,7 @@
       "inperson",
       "online"
      ],
-     "sections": 22,
+     "sections": 23,
      "schedule": [
       {
        "type": "Online Lecture",
@@ -3572,9 +3777,9 @@
        "end": null,
        "dates": "1/19–5/5",
        "sections": [
-        "ADL",
         "ADM",
-        "ADN"
+        "ADN",
+        "ADO"
        ]
       },
       {
@@ -3586,7 +3791,7 @@
        "end": 590,
        "dates": "1/19–5/5",
        "sections": [
-        "ADB"
+        "ADE"
        ]
       },
       {
@@ -3598,8 +3803,8 @@
        "end": 650,
        "dates": "1/19–5/5",
        "sections": [
-        "ADC",
-        "ADD"
+        "ADF",
+        "ADG"
        ]
       },
       {
@@ -3611,9 +3816,9 @@
        "end": 710,
        "dates": "1/19–5/5",
        "sections": [
-        "ADE",
-        "ADF",
-        "ADG"
+        "ADH",
+        "ADI",
+        "ADJ"
        ]
       },
       {
@@ -3625,8 +3830,8 @@
        "end": 770,
        "dates": "1/19–5/5",
        "sections": [
-        "ADH",
-        "ADI"
+        "ADK",
+        "ADL"
        ]
       },
       {
@@ -3689,7 +3894,8 @@
        "dates": "1/19–5/5",
        "sections": [
         "AD7",
-        "AD8"
+        "AD8",
+        "ADB"
        ]
       },
       {
@@ -3715,6 +3921,42 @@
       "semesters": 14
      },
      "notes": []
+    },
+    {
+     "name": "William Helmke",
+     "role": "discussion",
+     "modes": [
+      "inperson"
+     ],
+     "sections": 1,
+     "schedule": [
+      {
+       "type": "Discussion/Recitation",
+       "mode": "inperson",
+       "part": "full",
+       "days": "R",
+       "start": 780,
+       "end": 830,
+       "dates": "1/19–5/5",
+       "sections": [
+        "ADB"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": {
+      "aRate": 0.9429,
+      "aRateInclMinus": 0.9714,
+      "gpa": 3.97,
+      "students": 35,
+      "semesters": 5
+     },
+     "notes": [
+      {
+       "type": "smallSample",
+       "students": 35
+      }
+     ]
     }
    ],
    "extras": {},
@@ -5448,6 +5690,122 @@
       "semesters": 20
      },
      "notes": []
+    },
+    {
+     "name": "B Liu",
+     "role": "lead",
+     "modes": [
+      "inperson"
+     ],
+     "sections": 1,
+     "schedule": [
+      {
+       "type": "Laboratory-Discussion",
+       "mode": "inperson",
+       "part": "full",
+       "days": "TR",
+       "start": 480,
+       "end": 590,
+       "dates": "1/19–5/5",
+       "sections": [
+        "AY1"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
+    },
+    {
+     "name": "B Caraway",
+     "role": "lead",
+     "modes": [
+      "inperson"
+     ],
+     "sections": 1,
+     "schedule": [
+      {
+       "type": "Laboratory-Discussion",
+       "mode": "inperson",
+       "part": "full",
+       "days": "TR",
+       "start": 480,
+       "end": 590,
+       "dates": "1/19–5/5",
+       "sections": [
+        "AY2"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
+    },
+    {
+     "name": "C Bastias Diaz",
+     "role": "lead",
+     "modes": [
+      "inperson"
+     ],
+     "sections": 1,
+     "schedule": [
+      {
+       "type": "Laboratory-Discussion",
+       "mode": "inperson",
+       "part": "full",
+       "days": "TR",
+       "start": 480,
+       "end": 590,
+       "dates": "1/19–5/5",
+       "sections": [
+        "AY3"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
+    },
+    {
+     "name": "A Quin",
+     "role": "lead",
+     "modes": [
+      "inperson"
+     ],
+     "sections": 1,
+     "schedule": [
+      {
+       "type": "Laboratory-Discussion",
+       "mode": "inperson",
+       "part": "full",
+       "days": "TR",
+       "start": 480,
+       "end": 590,
+       "dates": "1/19–5/5",
+       "sections": [
+        "AY4"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
     },
     {
      "name": "S Singh",
@@ -9458,6 +9816,35 @@
       "semesters": 17
      },
      "notes": []
+    },
+    {
+     "name": "I Tuhtasunov",
+     "role": "lead",
+     "modes": [
+      "inperson"
+     ],
+     "sections": 1,
+     "schedule": [
+      {
+       "type": "Lecture-Discussion",
+       "mode": "inperson",
+       "part": "full",
+       "days": "TR",
+       "start": 930,
+       "end": 1010,
+       "dates": "1/19–5/5",
+       "sections": [
+        "D"
+       ]
+      }
+     ],
+     "homepage": null,
+     "stats": null,
+     "notes": [
+      {
+       "type": "noData"
+      }
+     ]
     }
    ],
    "extras": {},
@@ -10597,8 +10984,8 @@
    "gradesFrom": null,
    "title": "Mystics and Saints in Islam",
    "geneds": [
-    "Humanities - Lit & Arts",
-    "Cultural Studies - Non-West"
+    "Cultural Studies - Non-West",
+    "Humanities - Lit & Arts"
    ],
    "offered": true,
    "overall": {
@@ -10654,8 +11041,8 @@
    "description": "Examines mystical concepts and practices in Islam through the ages, through the lives and writings of important mystics and Sufi holy men and women, as well as the integration of mysticism and the Sufi Orders into Muslim society and Islamic orthodoxy. Same as SAME 260. No knowledge of Islam or foreign language is required.",
    "credits": "3",
    "genedCodes": [
-    "LA",
-    "NW"
+    "NW",
+    "LA"
    ],
    "status": "offered"
   }
